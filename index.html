@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo list</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <div class="screen homepage">
+            <header class="app-header">
+                <div class="header-left">
+                    <i class="fas fa-tasks header-icon"></i>
+                    <div class="header-welcome">
+                        <p class="welcome-message">Добро пожаловать!</p>
+                    </div>
+                </div>
+                <div class="header-right">
+                </div>
+            </header>
+
+            <h2 class="main-subtitle">Создайте свой список дел на сегодня</h2>
+
+            <div class="progress-summary">
+                <div class="progress-header">
+                    <h3>Сводка прогресса за сегодня</h3>
+                </div>
+                <div class="progress-bar-container">
+                    <div class="progress-bar-background">
+                        <div class="progress-bar-fill"></div>
+                    </div>
+                    <span class="progress-percentage">0%</span>
+                </div>
+                <p class="tasks-count">0 Задач</p>
+            </div>
+
+            <h3 class="section-title">Задачи на сегодня</h3>
+
+            <div class="task-list-today" id="taskListToday">
+                <div class="no-tasks-message">
+                    <p>Список задач пуст. Добавьте новую задачу!</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="screen create-task">
+            <header class="app-header-task">
+                <h3>Создать задачу</h3>
+            </header>
+
+            <div class="task-creation-form">
+                <h4>Описание задачи</h4>
+                <input type="text" id="taskNameInput" placeholder="Название задачи">
+                <textarea id="taskDescriptionInput" placeholder="Описание задачи....."></textarea>
+
+                <div class="time-interval-section">
+                    <h4>Промежуток времени</h4>
+                    <div class="time-inputs">
+                        <input type="time" id="startTimeInput" class="time-input">
+                        <span>-</span>
+                        <input type="time" id="endTimeInput" class="time-input">
+                    </div>
+                </div>
+            </div>
+
+            <button class="create-task-btn">Добавить</button>
+        </div>
+    </div>
+
+    <div id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
